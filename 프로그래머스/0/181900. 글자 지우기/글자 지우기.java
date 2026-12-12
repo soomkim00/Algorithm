@@ -1,13 +1,13 @@
 class Solution {
     public String solution(String my_string, int[] indices) {
-        boolean[] isEmpty = new boolean[my_string.length()];
-        for (int indice : indices) {
-            isEmpty[indice] = true;
+        boolean[] removed = new boolean[my_string.length()];
+        for (int index : indices) {
+            removed[index] = true;
         }
-        
+
         StringBuilder sb = new StringBuilder();
         for (int i = 0; i < my_string.length(); i++) {
-            if (!isEmpty[i]) {
+            if (!removed[i]) {
                 sb.append(my_string.charAt(i));
             }
         }
